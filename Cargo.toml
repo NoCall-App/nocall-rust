@@ -7,6 +7,7 @@ description = "Rust client for the NoCall API: phone number lookup, spam call an
 homepage = "https://nocall.io"
 repository = "https://github.com/NoCall-App/nocall-rust"
 readme = "README.md"
+license = "MIT"
 keywords = ["phone", "spam", "sms", "scam", "caller-id"]
 
 [dependencies]

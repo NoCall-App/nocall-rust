@@ -66,4 +66,6 @@ Change the timeout, the retries or the address with `Client::new(key).base_url(.
 - OpenAPI: [api.nocall.io/v2/openapi.json](https://api.nocall.io/v2/openapi.json)
 - Support: [support@nocall.io](mailto:support@nocall.io)
 
-© Byteguard Sociedad Limitada
+## License
+
+[MIT](LICENSE) © Byteguard Sociedad Limitada
