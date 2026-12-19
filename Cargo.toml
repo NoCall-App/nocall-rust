@@ -1,0 +1,15 @@
+[package]
+name = "nocall"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.71"
+description = "Rust client for the NoCall API: phone number lookup, spam call and SMS scam checks."
+homepage = "https://nocall.io"
+repository = "https://github.com/NoCall-App/nocall-rust"
+readme = "README.md"
+keywords = ["phone", "spam", "sms", "scam", "caller-id"]
+
+[dependencies]
+serde_json = "1"
+ureq = { version = "2", features = ["json"] }
+uuid = { version = "1", features = ["v4"] }
